@@ -42,5 +42,4 @@
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=FYMajid&theme=dracula&hide_border=false" height="185" alt="GitHub Streak" />
   <img src="https://raw.githubusercontent.com/FYMajid/FYMajid/languages-output/languages.svg" height="185" alt="Top Languages" />
   <br />
-  <img src="https://raw.githubusercontent.com/FYMajid/FYMajid/activity-graph-output/activity-graph.svg" width="96%" alt="Activity Graph" />
 </div>
